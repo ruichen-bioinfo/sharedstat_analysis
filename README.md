@@ -12,6 +12,9 @@ Rui Chen, Ludwig-Maximilians-Universität München.
 The three share inputs (P1 and P3 use the same hybrid data; P3 uses the gene classes defined in P2), so one record
 serves all three. It holds only what reproduces the reported numbers and figures.
 
+Release 1.1.0 (31 October 2026) adds `revision_2026_10/`, the analyses added for the revised P1 and P2. The files
+of release 1.0.1 are unchanged. P3 is being revised; its files here are those of 1.0.1. `CHANGES.md` lists what changed.
+
 ## Contents
 
 | path | contents |
@@ -32,6 +35,7 @@ serves all three. It holds only what reproduces the reported numbers and figures
 | `ENVIRONMENT/` | R `sessionInfo()`, installed R package versions and the conda package list |
 | `proofs/lean/` | Lean 4 (v4.14.0, Mathlib) checks of the algebra in P1 Supplementary Note S2 |
 | `REPRODUCTION.md` | the result of rerunning everything, and what was rerun for version 1.0.1 |
+| `revision_2026_10/` | analyses added for the revised P1 (Table 3, the compensation correction, Figures 1 and 5) and P2 (drug-specific readouts with the GSE260591 calibration, the external Msn2/4 class from GSE108736, Figure 5); `README.md` there |
 | `SHA256SUMS.txt` | checksums of every file |
 
 The number tables are candidate lists: a value can also appear by coincidence in an unrelated column. Sections that report no results (data availability, acknowledgements, references, disclosures) are not included.
