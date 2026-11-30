@@ -192,7 +192,7 @@ run_one <- function(kappa, ref_I, tag) {
 ## ---------------------------------------------------------------- S1 / S2 / S3 ---
 KAPPAS <- c(-3.0, -2.2, -1.4, -0.7, 0, 0.4, 0.8, 1.2, 1.6, 2.2)   # symmetric in sign
 REAL_SEV <- -0.157   # the real dataset's measured share non-additivity (defined before first use)
-say("\n---- severity sweep: kappa changes the dominator set, inducing non-additive responding-class share by closure ----")
+say("\n---- severity sweep: kappa changes the dominator set, inducing non-additive responding-class share by final ----")
 ALL <- list()
 for (kp in KAPPAS) {
   r <- run_one(kp, ref_I = 0.0, tag = "S1 clean reference")

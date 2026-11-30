@@ -1,0 +1,6 @@
+gamma	thr_kappa0	median_thr_kappa	iqr_thr_kappa_lo	iqr_thr_kappa_hi	pt_below_k0	pt_below_kap	ci_unwidened_below_k0	ci_unwidened_below_kap	ci_rho_below_k0	ci_rho_below_kap	ci_rho2_below_k0	ci_rho2_below_kap	ci_rho2_span_k0	ci_rho2_span_kap	ci_rho2_above_k0	ci_rho2_above_kap
+1.1	0.9091	0.8764	0.8517	0.8926	61	39	39	17	12	4	2	0	96	88	10	20
+1.2	0.8333	0.8034	0.7807	0.8182	28	18	17	7	4	1	0	0	72	63	36	45
+1.3	0.7692	0.7416	0.7207	0.7553	17	4	6	2	3	1	0	0	58	53	50	55
+1.5	0.6667	0.6427	0.6246	0.6546	3	2	3	1	1	1	0	0	43	39	65	69
+2	0.5	0.482	0.4684	0.4909	2	1	1	1	1	0	0	0	25	20	83	88

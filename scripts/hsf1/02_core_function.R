@@ -86,7 +86,7 @@ lut  <- lut[!duplicated(key)]
 
 ## ------------------------------------------------------------------- ontology -----
 ## Parse go-basic.obo. Only is_a and part_of are followed: go-basic is the filtered
-## release that guarantees these two relations form a DAG, so upward closure terminates.
+## release that guarantees these two relations form a DAG, so upward final terminates.
 say("\nparsing ontology ...")
 ob <- readLines(file.path(ref, "go-basic.obo"), warn = FALSE)
 starts <- which(ob == "[Term]")
@@ -147,7 +147,7 @@ say("  mapped to systematic IDs: %d of %d rows (%.1f%%), %d distinct genes",
 A <- unique(GAF[!is.na(sys) & go %in% TERM$id, .(sys, go)])
 
 ## Propagate to ancestors. Iterate child->parent joins until no new (gene, term) pair
-## appears; that is the ancestor closure of the annotation set, which is what the
+## appears; that is the ancestor final of the annotation set, which is what the
 ## ontology's true-path rule requires.
 say("  propagating to ancestors ...")
 frontier <- copy(A); it <- 0L
@@ -159,7 +159,7 @@ repeat {
   new <- fsetdiff(nxt, A)
   if (!nrow(new)) break
   A <- unique(rbind(A, new)); frontier <- new
-  if (it > 50L) stop("closure did not terminate -- ontology is not acyclic as assumed")
+  if (it > 50L) stop("final did not terminate -- ontology is not acyclic as assumed")
 }
 say("  annotations: %d direct+propagated pairs over %d genes and %d terms (%d iterations)",
     nrow(A), A[, uniqueN(sys)], A[, uniqueN(go)], it)

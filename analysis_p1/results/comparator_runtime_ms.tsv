@@ -1,0 +1,6 @@
+method	ms_per_4284_genes
+sharedstat (h + kappa + two_direction point)	0.95
+sharedstat::two_direction (1,000 module boot)	242
+limma::duplicateCorrelation (6-library panel)	1508
+SIMEX (B = 200)	165
+Deming / TLS	0.14

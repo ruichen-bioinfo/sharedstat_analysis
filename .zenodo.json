@@ -1,30 +1,30 @@
 {
-  "title": "Analysis record for three manuscripts on the yeast heat-shock response (sharedstat analysis)",
+  "title": "Analysis code, Lean 4 proofs, derived tables, and workbooks for sharedstat (BMC Bioinformatics) and Hsf1 x Msn2/4 heat-shock reanalysis (G3)",
   "upload_type": "software",
-  "version": "1.1.0",
-  "description": "Analysis and figure scripts, derived tables, parameters, figures, environment record and reproduction record behind three manuscripts by Rui Chen: (P1) Shared-component error can reverse comparative gains in hybrid allele-specific expression: reliability diagnostics and correction; (P2) Msn2/4-dependent expression is sustained at 37 °C after Hsf1 anchor-away with rapamycin: a four-genotype reanalysis of the Saccharomyces cerevisiae heat-shock response; (P3) Allele-linked divergence falls while the parental remainder rises during heat shock in six Saccharomyces hybrids. Code is MIT-licensed; the author's contribution to the derived tables is CC0 1.0, and tables derived from public datasets remain subject to the terms of those sources. Requires sharedstat 0.1.3 (doi:10.5281/zenodo.23070215). Release 1.1.0 adds the analyses of the revised P1 and P2 (folder revision_2026_10), which use sharedstat 0.2.0 (source tarball included there); the files of release 1.0.1 are unchanged.",
+  "version": "1.2.0",
+  "license": "MIT",
+  "access_right": "open",
   "creators": [
     {
       "name": "Chen, Rui",
-      "affiliation": "Ludwig-Maximilians-Universität München"
+      "affiliation": "Ludwig-Maximilians-Universit\u00e4t M\u00fcnchen; Technical University of Munich"
     }
   ],
-  "license": "MIT",
+  "description": "Reproducibility archive containing all analysis scripts, Lean 4 formal proofs, derived numerical tables, consolidated supplementary workbooks, and vector figures for the sharedstat software manuscript (BMC Bioinformatics) and the Saccharomyces cerevisiae Hsf1 x Msn2/4 heat-shock reanalysis (G3).",
   "keywords": [
     "allele-specific expression",
-    "measurement error",
-    "reliability",
-    "heat shock",
-    "Saccharomyces",
+    "errors-in-variables",
+    "reused-reference bias",
+    "compositional RNA-seq",
     "Hsf1",
     "Msn2/4",
-    "cis/trans divergence"
+    "Saccharomyces cerevisiae",
+    "sharedstat"
   ],
   "related_identifiers": [
     {
-      "identifier": "10.5281/zenodo.23070215",
-      "relation": "requires",
-      "resource_type": "software",
+      "identifier": "10.5281/zenodo.23825771",
+      "relation": "isSupplementTo",
       "scheme": "doi"
     }
   ]

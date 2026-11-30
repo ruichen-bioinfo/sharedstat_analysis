@@ -1,0 +1,10 @@
+candidate_gamma	zone	count_at_kappa_0	count_with_measured_kappa	practitioner_action
+1.1	Zone 1: CI(h) wholly < (1-kappa)/gamma	2	0	Do NOT trust single-replicate naive slope < 1 (sign-reversal regime); require >= 2 blocks & run two_direction().
+1.1	Zone 2: CI(h) spans (1-kappa)/gamma	96	88	Single-replicate slope is sign-ambiguous against candidate gamma; require >= 2 blocks & run two_direction() to classify ordering vs cis dispersion.
+1.1	Zone 3: CI(h) wholly > (1-kappa)/gamma	10	20	Single-replicate attenuation cannot alone push true gamma >= candidate below 1; report sensitivity interval [(naive - kappa)/h_hi, (naive - kappa)/h_lo] or two_direction() if >= 2 blocks exist.
+1.2	Zone 1: CI(h) wholly < (1-kappa)/gamma	0	0	Do NOT trust single-replicate naive slope < 1 (sign-reversal regime); require >= 2 blocks & run two_direction().
+1.2	Zone 2: CI(h) spans (1-kappa)/gamma	72	63	Single-replicate slope is sign-ambiguous against candidate gamma; require >= 2 blocks & run two_direction() to classify ordering vs cis dispersion.
+1.2	Zone 3: CI(h) wholly > (1-kappa)/gamma	36	45	Single-replicate attenuation cannot alone push true gamma >= candidate below 1; report sensitivity interval [(naive - kappa)/h_hi, (naive - kappa)/h_lo] or two_direction() if >= 2 blocks exist.
+1.3	Zone 1: CI(h) wholly < (1-kappa)/gamma	0	0	Do NOT trust single-replicate naive slope < 1 (sign-reversal regime); require >= 2 blocks & run two_direction().
+1.3	Zone 2: CI(h) spans (1-kappa)/gamma	58	53	Single-replicate slope is sign-ambiguous against candidate gamma; require >= 2 blocks & run two_direction() to classify ordering vs cis dispersion.
+1.3	Zone 3: CI(h) wholly > (1-kappa)/gamma	50	55	Single-replicate attenuation cannot alone push true gamma >= candidate below 1; report sensitivity interval [(naive - kappa)/h_hi, (naive - kappa)/h_lo] or two_direction() if >= 2 blocks exist.

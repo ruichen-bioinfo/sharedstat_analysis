@@ -2,7 +2,7 @@
 ## 102_p1_table1_uncertainty.R -- uncertainty and reading comparison for P1 Table 1. Per hybrid, the median over the
 ## three DE methods of the naive gain (1 + OLS slope) and of the IV gain with its interval (gain_iv.tsv, model A), the
 ## first-stage correlation of R with the instrument S, the reliability-corrected gain naive/h (h = h_nofilt from
-## p1_anchor_diagnosis.tsv), the closure naive - IV x h, and the rank agreement of the three readings. These
+## p1_anchor_diagnosis.tsv), the final naive - IV x h, and the rank agreement of the three readings. These
 ## definitions were fixed before this analysis was run.
 suppressPackageStartupMessages(library(data.table))
 root <- Sys.getenv("PBL_ROOT", unset = normalizePath(".")); outd <- file.path(root, "data/02_processed/crossspecies")
@@ -22,7 +22,7 @@ chk <- merge(GI, FS, by = c("group", "method")); stopifnot(all(chk$n.x == chk$n.
 T <- GI[, .(naive = median(1 + slope_ols), iv = median(gain_iv), iv_lo = 1 + median(iv_lo), iv_hi = 1 + median(iv_hi)), by = group]
 T <- merge(T, FS[, .(first_stage_r = median(first_stage_r)), by = group], by = "group")
 H <- fread(file.path(root, "data/02_processed/hsf1/p1_anchor_diagnosis.tsv"))[, .(group = hybrid, h = h_nofilt)]
-T <- merge(T, H, by = "group")[, `:=`(rel_corrected = naive / h, closure = naive - iv * h,
+T <- merge(T, H, by = "group")[, `:=`(rel_corrected = naive / h, final = naive - iv * h,
    iv_excludes_1 = iv_lo > 1 | iv_hi < 1)]
 T[, `:=`(rank_naive = rank(-abs(naive - 1)), rank_iv = rank(-abs(iv - 1)), rank_rel = rank(-abs(rel_corrected - 1)))]
 fwrite(T, file.path(outd, "p1_table1_uncertainty.tsv"), sep = "\t")
